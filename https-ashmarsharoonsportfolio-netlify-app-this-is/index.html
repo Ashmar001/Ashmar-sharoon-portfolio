@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashmar Sharoon | AI & Web Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home">AS.</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero panel" id="home">
+        <div class="portrait-stage reveal">
+          <img src="assets/ashmar-background.jpeg" alt="Ashmar Sharoon AI developer illustration" />
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="kicker reveal">M.Sc. IT / Machine Learning / Python</p>
+          <h1 class="hero-heading reveal">Ashmar Sharoon</h1>
+          <p class="hero-subtitle reveal">Aspiring IT Professional. AI & Web Builder.</p>
+          <div class="hero-actions reveal">
+            <a class="pill-button primary" href="#projects">Explore Work</a>
+            <button class="pill-button" type="button" data-contact-open>Hire Me</button>
+          </div>
+        </div>
+
+        <div class="hero-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Ashmar - AI - NLP - OpenCV - Flask - Full Stack -</span>
+            <span>Ashmar - AI - NLP - OpenCV - Flask - Full Stack -</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about panel neon-panel" id="about">
+        <div class="section-title reveal">
+          <span>01</span>
+          <h2>About.</h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy reveal">
+            <p class="about-lead">
+              I build practical AI and web projects with a strong machine-learning foundation.
+            </p>
+            <p>
+              Currently pursuing M.Sc. Information Technology, I work with Python, NLP, OpenCV,
+              Flask, and responsive frontend design to turn ideas into usable products.
+            </p>
+          </div>
+          <div class="about-tags reveal" aria-label="Core strengths">
+            <span>Python</span>
+            <span>NLP</span>
+            <span>OpenCV</span>
+            <span>Flask</span>
+            <span>Responsive UI</span>
+          </div>
+          <div class="proof-strip reveal">
+            <div>
+              <strong>TCS</strong>
+              <span>Smart Hiring offer received</span>
+            </div>
+            <div>
+              <strong>1st</strong>
+              <span>Hackstronauts 24-hour hackathon</span>
+            </div>
+            <div>
+              <strong>Finalist</strong>
+              <span>Google Developers Hack Tech 2.0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills panel" id="skills">
+        <div class="section-title reveal">
+          <span>02</span>
+          <h2>Technical Skills.</h2>
+        </div>
+        <div class="skill-board reveal">
+          <article class="skill-box wide">
+            <h3>Programming</h3>
+            <div class="chips">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </article>
+          <article class="skill-box">
+            <h3>Machine Learning & AI</h3>
+            <div class="chips">
+              <span>Scikit-learn</span>
+              <span>TensorFlow</span>
+              <span>Keras</span>
+              <span>PyTorch</span>
+              <span>OpenCV</span>
+            </div>
+          </article>
+          <article class="skill-box">
+            <h3>NLP</h3>
+            <div class="chips">
+              <span>Text Preprocessing</span>
+              <span>Sentiment Analysis</span>
+              <span>NER</span>
+              <span>NLTK</span>
+            </div>
+          </article>
+          <article class="skill-box">
+            <h3>Data</h3>
+            <div class="chips">
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Matplotlib</span>
+              <span>Seaborn</span>
+            </div>
+          </article>
+          <article class="skill-box">
+            <h3>Frameworks & Tools</h3>
+            <div class="chips">
+              <span>Flask</span>
+              <span>MongoDB</span>
+              <span>GitHub</span>
+              <span>Netlify</span>
+              <span>VS Code</span>
+            </div>
+          </article>
+        </div>
+        <div class="soft-marquee" aria-hidden="true">
+          <div class="soft-track">
+            <span>Problem Solving</span>
+            <span>Communication</span>
+            <span>Time Management</span>
+            <span>Creative Thinking</span>
+            <span>Adaptability</span>
+            <span>Teamwork</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects panel" id="projects">
+        <div class="section-title reveal">
+          <span>03</span>
+          <h2>My Projects.</h2>
+        </div>
+
+        <div class="project-showcase reveal">
+          <a class="project-row active" href="https://github.com/Ashmar001/Full-Stack-Chatting-Website" target="_blank" rel="noreferrer">
+            <span class="project-index">01</span>
+            <div>
+              <h3>Chat Platform with Sentiment Analysis</h3>
+              <p>Real-time chat app with interactive UI and NLP sentiment classification.</p>
+              <div class="chips compact">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>NLP</span>
+              </div>
+            </div>
+          </a>
+          <a class="project-row" href="https://github.com/Ashmar001/Real-Time-Focus-Monitor-Chrome-Extension-" target="_blank" rel="noreferrer">
+            <span class="project-index">02</span>
+            <div>
+              <h3>Real-Time Focus Monitor</h3>
+              <p>Chrome extension using OpenCV for facial and attention analysis in online classes.</p>
+              <div class="chips compact">
+                <span>OpenCV</span>
+                <span>Python</span>
+                <span>Extension</span>
+              </div>
+            </div>
+          </a>
+          <a class="project-row" href="https://unfilteredhealing.in/" target="_blank" rel="noreferrer">
+            <span class="project-index">03</span>
+            <div>
+              <h3>Client Website - Unfiltered Healing</h3>
+              <p>Responsive mental-health services website with service, workshop, and contact pages.</p>
+              <div class="chips compact">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="timeline panel" id="recognition">
+        <div class="section-title reveal">
+          <span>04</span>
+          <h2>Recognition.</h2>
+        </div>
+        <div class="timeline-list reveal">
+          <article>
+            <span>2025</span>
+            <h3>TCS Smart Hiring - Graduate Trainee offer received</h3>
+            <p>Cleared NQT and technical interviews; declined to pursue M.Sc. Information Technology.</p>
+          </article>
+          <article>
+            <span>Winner</span>
+            <h3>Hackstronauts 24-Hour Hackathon</h3>
+            <p>1st place at SRM College among 50+ teams.</p>
+          </article>
+          <article>
+            <span>Finalist</span>
+            <h3>Google Developers Hack Tech 2.0</h3>
+            <p>Selected among hundreds of participants.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="education panel">
+        <div class="section-title reveal">
+          <span>05</span>
+          <h2>Education.</h2>
+        </div>
+        <div class="education-grid reveal">
+          <article>
+            <span>Currently pursuing</span>
+            <h3>M.Sc. Information Technology</h3>
+            <p>Sri Krishna Arts & Science College, Coimbatore</p>
+            <strong>CGPA 7.5 / Expected Graduation 2027</strong>
+          </article>
+          <article>
+            <span>Graduated 2024</span>
+            <h3>B.Sc. Artificial Intelligence and Machine Learning</h3>
+            <p>Rathinam College of Arts and Science, Coimbatore</p>
+            <strong>CGPA 7.8</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact panel" id="contact">
+        <div class="contact-card reveal">
+          <p class="kicker">Open to entry-level IT roles</p>
+          <h2>Let me build useful AI and web experiences with your team.</h2>
+          <div class="contact-links">
+            <a href="mailto:ashmarsharoon@gmail.com">ashmarsharoon@gmail.com</a>
+            <a href="tel:+919566412740">+91 9566412740</a>
+            <a href="https://github.com/Ashmar001" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/ashmar-sharoon-b7135a255" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="contact-modal" aria-hidden="true">
+      <div class="contact-modal__backdrop" data-contact-close></div>
+      <div class="contact-modal__card" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+        <button class="contact-modal__close" type="button" data-contact-close aria-label="Close contact panel">Close</button>
+        <p class="kicker">Ready to connect</p>
+        <h2 id="contact-modal-title">Hire Ashmar</h2>
+        <p>Reach me directly for entry-level IT, AI/ML, web development, and internship opportunities.</p>
+        <div class="contact-modal__links">
+          <a href="mailto:ashmarsharoon@gmail.com">ashmarsharoon@gmail.com</a>
+          <a href="tel:+919566412740">+91 9566412740</a>
+          <a href="https://github.com/Ashmar001" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a href="https://www.linkedin.com/in/ashmar-sharoon-b7135a255" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
